@@ -1,7 +1,12 @@
-# 5 款免费 VPN 推荐，写代码、查资料怎么选？
+# 免费VPN节点分享（2026.12.25），定期刷新，亲测有效
 
+## 免费节点，亲测有效
+- SunVPN https://sunvpn.website
+1. https://sunvpn.website/sub/ZnJlZV9ub2RlLDE3OTgxNzkwNzcOrR7Uk8Nc6
+2. https://sunvpn.website/sub/ZnJlZV9ub2RlMiwxNzk4MTc5MDc3ue31g5on2n
+
+# 免费VPN推荐
 同样是逛 GitHub，翻几页 Issue，2 GB 流量能用挺久。点进 Releases，顺手下个大安装包，可能就把一个月的额度用完了。
-
 所以我挑免费 VPN，先看平时拿它干什么。下面这 5 款里，**4 款能长期免费用，SunVPN 有新用户试用和邀请奖励**。SunVPN 是我自己在维护的项目，其他几款按官网公布的免费条件来聊，没做统一测速。
 
 | VPN | 免费额度 | 适合什么情况 |
